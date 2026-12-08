@@ -1,0 +1,4 @@
+Gas selection failed
+
+Caused by:
+    code: 'The service is currently unavailable', message: "upstream connect error or disconnect/reset before headers. reset reason: connection termination"

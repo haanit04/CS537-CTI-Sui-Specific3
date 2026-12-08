@@ -1,0 +1,7 @@
+Gas selection failed
+
+Caused by:
+    0: code: 'Unknown error', message: "transport error", source: tonic::transport::Error(Transport, hyper::Error(Io, Kind(ConnectionReset)))
+    1: transport error
+    2: connection error
+    3: connection reset

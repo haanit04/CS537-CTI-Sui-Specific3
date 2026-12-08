@@ -1,0 +1,39 @@
+{
+    "objectId": "0x6c2d707bfc97db8602c4aa0f810ab84ab623cd7fa08340a5acfbd1c26bf732d8",
+    "version": 1120876895,
+    "digest": "3fmkMJ65KXe9WuNbo8zFbpjUwDVM8V1tGJ4fi2JZtdmH",
+    "objType": "0x724ad12b028bb5038c5e305c37de9958a7a19ce8159a6654a9edfa33a5c3c767::bag_df::CTICollection",
+    "owner": {
+        "Shared": {
+            "initial_shared_version": 6
+        }
+    },
+    "prevTx": "5bQG3J2mgC945s5CbTue2b4RFJzAJ5dKTHnnC9bZo29j",
+    "storageRebate": 3967200,
+    "content": {
+        "cti_objects": {
+            "id": "0x04b8177aa496a4bf2a44a4858e3b09ea603dcf63e205cf3dcd607bfbb565cec3",
+            "size": "3"
+        },
+        "cti_producers": {
+            "id": "0x2657d30b25c79ba8eb3034d3ca7680945e7bc61dd8c7243cd90986dadc0c3f58",
+            "size": "3"
+        },
+        "id": "0x6c2d707bfc97db8602c4aa0f810ab84ab623cd7fa08340a5acfbd1c26bf732d8",
+        "manager": "0x03f62ed3105c817d5705fb3f4e89f35ba6161538229ea1c938fb8e645d6c9d74",
+        "producers": [
+            "0xb7664ad8bc2220d7a3c48e561d122f03152f2767a8ad3eb290999946ff498af8",
+            "0xe406fc35ebf628b3adb9344e5324ae20eab73af8ab7dd61887ba883d0b6881e1",
+            "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa"
+        ],
+        "ranked_ctis": [
+            "0x81329d0fd5bcd68854170b68d16cdc0f2316da25844d019833bd043548200544",
+            "0x010a4a92e86cfa9bdf77f2906e146d3eec7153254e4325f7b19b5bb41e5a9888",
+            "0xdecdb5c0b42b4bcd68ccd002bfd40f4f87d3c08233b385819d2d7cded09c37bb"
+        ],
+        "reputation": {
+            "id": "0xcf45fd63eff7d649257323690b294c38864f528fb0da33e4308bcf1947087657",
+            "size": "3"
+        }
+    }
+}

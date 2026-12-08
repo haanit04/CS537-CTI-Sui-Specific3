@@ -1,0 +1,7 @@
+code: 'The service is currently unavailable', message: "http2 error", source: tonic::transport::Error(Transport, hyper::Error(Http2, KeepAliveTimedOut))
+
+Caused by:
+    0: transport error
+    1: http2 error
+    2: keep-alive timed out
+    3: operation timed out

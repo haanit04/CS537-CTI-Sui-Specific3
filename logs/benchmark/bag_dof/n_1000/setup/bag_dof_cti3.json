@@ -1,0 +1,669 @@
+{
+  "digest": "7EhP5A2q8fgjeZmZQUnrdVkzLCtjR8LpgGUtAaQXAYfv",
+  "transaction": {
+    "data": {
+      "messageVersion": "v1",
+      "transaction": {
+        "kind": "ProgrammableTransaction",
+        "inputs": [
+          {
+            "type": "object",
+            "objectType": "sharedObject",
+            "objectId": "0x2083b353849d4880ab2e0c5943fa8be12f60f4ab9daf1e18ce7c6ec3b685dd63",
+            "initialSharedVersion": "6",
+            "mutable": true
+          },
+          {
+            "type": "pure",
+            "valueType": null,
+            "value": [
+              157,
+              3,
+              13,
+              10,
+              123,
+              13,
+              10,
+              32,
+              32,
+              32,
+              32,
+              34,
+              116,
+              121,
+              112,
+              101,
+              34,
+              58,
+              32,
+              34,
+              114,
+              101,
+              108,
+              97,
+              116,
+              105,
+              111,
+              110,
+              115,
+              104,
+              105,
+              112,
+              34,
+              44,
+              13,
+              10,
+              32,
+              32,
+              32,
+              32,
+              34,
+              115,
+              112,
+              101,
+              99,
+              95,
+              118,
+              101,
+              114,
+              115,
+              105,
+              111,
+              110,
+              34,
+              58,
+              32,
+              34,
+              50,
+              46,
+              49,
+              34,
+              44,
+              13,
+              10,
+              32,
+              32,
+              32,
+              32,
+              34,
+              116,
+              105,
+              101,
+              114,
+              34,
+              58,
+              32,
+              34,
+              51,
+              34,
+              44,
+              13,
+              10,
+              32,
+              32,
+              32,
+              32,
+              34,
+              105,
+              100,
+              34,
+              58,
+              32,
+              34,
+              114,
+              101,
+              108,
+              97,
+              116,
+              105,
+              111,
+              110,
+              115,
+              104,
+              105,
+              112,
+              45,
+              45,
+              99,
+              53,
+              50,
+              102,
+              49,
+              52,
+              54,
+              97,
+              45,
+              55,
+              51,
+              97,
+              55,
+              45,
+              52,
+              55,
+              99,
+              51,
+              45,
+              56,
+              102,
+              53,
+              98,
+              45,
+              102,
+              97,
+              55,
+              54,
+              55,
+              50,
+              53,
+              51,
+              53,
+              57,
+              50,
+              56,
+              34,
+              44,
+              13,
+              10,
+              32,
+              32,
+              32,
+              32,
+              34,
+              99,
+              114,
+              101,
+              97,
+              116,
+              101,
+              100,
+              34,
+              58,
+              32,
+              34,
+              50,
+              48,
+              50,
+              54,
+              45,
+              48,
+              49,
+              45,
+              49,
+              48,
+              84,
+              49,
+              50,
+              58,
+              48,
+              48,
+              58,
+              48,
+              48,
+              46,
+              48,
+              48,
+              48,
+              90,
+              34,
+              44,
+              13,
+              10,
+              32,
+              32,
+              32,
+              32,
+              34,
+              109,
+              111,
+              100,
+              105,
+              102,
+              105,
+              101,
+              100,
+              34,
+              58,
+              32,
+              34,
+              50,
+              48,
+              50,
+              54,
+              45,
+              48,
+              49,
+              45,
+              49,
+              48,
+              84,
+              49,
+              50,
+              58,
+              48,
+              48,
+              58,
+              48,
+              48,
+              46,
+              48,
+              48,
+              48,
+              90,
+              34,
+              44,
+              13,
+              10,
+              32,
+              32,
+              32,
+              32,
+              34,
+              114,
+              101,
+              108,
+              97,
+              116,
+              105,
+              111,
+              110,
+              115,
+              104,
+              105,
+              112,
+              95,
+              116,
+              121,
+              112,
+              101,
+              34,
+              58,
+              32,
+              34,
+              105,
+              110,
+              100,
+              105,
+              99,
+              97,
+              116,
+              101,
+              115,
+              34,
+              44,
+              13,
+              10,
+              32,
+              32,
+              32,
+              32,
+              34,
+              115,
+              111,
+              117,
+              114,
+              99,
+              101,
+              95,
+              114,
+              101,
+              102,
+              34,
+              58,
+              32,
+              34,
+              105,
+              110,
+              100,
+              105,
+              99,
+              97,
+              116,
+              111,
+              114,
+              45,
+              45,
+              100,
+              56,
+              101,
+              97,
+              51,
+              56,
+              52,
+              51,
+              45,
+              51,
+              101,
+              102,
+              51,
+              45,
+              52,
+              57,
+              51,
+              98,
+              45,
+              56,
+              48,
+              51,
+              57,
+              45,
+              99,
+              102,
+              55,
+              101,
+              51,
+              99,
+              98,
+              102,
+              97,
+              100,
+              101,
+              49,
+              34,
+              44,
+              13,
+              10,
+              32,
+              32,
+              32,
+              32,
+              34,
+              116,
+              97,
+              114,
+              103,
+              101,
+              116,
+              95,
+              114,
+              101,
+              102,
+              34,
+              58,
+              32,
+              34,
+              109,
+              97,
+              108,
+              119,
+              97,
+              114,
+              101,
+              45,
+              45,
+              51,
+              49,
+              98,
+              57,
+              52,
+              54,
+              98,
+              102,
+              45,
+              55,
+              97,
+              101,
+              54,
+              45,
+              52,
+              99,
+              97,
+              102,
+              45,
+              98,
+              56,
+              102,
+              98,
+              45,
+              101,
+              53,
+              57,
+              99,
+              49,
+              57,
+              99,
+              52,
+              48,
+              51,
+              51,
+              98,
+              34,
+              13,
+              10,
+              125,
+              13,
+              10
+            ]
+          },
+          {
+            "type": "pure",
+            "valueType": null,
+            "value": [
+              3
+            ]
+          },
+          {
+            "type": "object",
+            "objectType": "sharedObject",
+            "objectId": "0x0000000000000000000000000000000000000000000000000000000000000006",
+            "initialSharedVersion": "1",
+            "mutable": false
+          }
+        ],
+        "transactions": [
+          {
+            "MoveCall": {
+              "package": "0x724ad12b028bb5038c5e305c37de9958a7a19ce8159a6654a9edfa33a5c3c767",
+              "module": "bag_dof",
+              "function": "create_cti",
+              "arguments": [
+                {
+                  "Input": 0
+                },
+                {
+                  "Input": 1
+                },
+                {
+                  "Input": 2
+                },
+                {
+                  "Input": 3
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "sender": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa",
+      "gasData": {
+        "payment": [],
+        "owner": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa",
+        "price": "1000",
+        "budget": "13392773"
+      }
+    },
+    "txSignatures": [
+      "ADKUl+O+XIWK8n6NUIQn+L7EuIFrILrMyZ2vsJspBDKff9y4BFSuQZgipZhq2SxdMRLv0gGusFy2MUGI0yTuKgWbN+zSXTAPdJPpY2BuKQejLF34GHxvTn9LYtSlCoTlzw=="
+    ]
+  },
+  "effects": {
+    "messageVersion": "v1",
+    "status": {
+      "status": "success"
+    },
+    "executedEpoch": "1307",
+    "gasUsed": {
+      "computationCost": "1000000",
+      "storageCost": "14136000",
+      "storageRebate": "3731227",
+      "nonRefundableStorageFee": "373"
+    },
+    "modifiedAtVersions": [
+      {
+        "objectId": "0x2083b353849d4880ab2e0c5943fa8be12f60f4ab9daf1e18ce7c6ec3b685dd63",
+        "sequenceNumber": "1120877118"
+      }
+    ],
+    "sharedObjects": [
+      {
+        "objectId": "0x2083b353849d4880ab2e0c5943fa8be12f60f4ab9daf1e18ce7c6ec3b685dd63",
+        "version": 1120877118,
+        "digest": "3UKwnAuQqGZJbRDtr1TRvdqUJF4VpfAjsDmcUGqct2cm"
+      },
+      {
+        "objectId": "0x0000000000000000000000000000000000000000000000000000000000000006",
+        "version": 1120877152,
+        "digest": "5CgQb68sRrRb2s1CVYwfPNToZtSGPS7nd1Vu5gwzTW7f"
+      }
+    ],
+    "transactionDigest": "7EhP5A2q8fgjeZmZQUnrdVkzLCtjR8LpgGUtAaQXAYfv",
+    "created": [
+      {
+        "owner": {
+          "ObjectOwner": "0x05661681ca18270f8dc50d02de48fcfdaa98e8c8c37c1ded8b866dc1db54d89e"
+        },
+        "reference": {
+          "objectId": "0x3bd155b71e17bc21fb1a1c21fc7c914f6165cbf8637d0bdea26316b82ab137b8",
+          "version": 1120877153,
+          "digest": "GNgiHw2AufjNvTJBVVH3BK1cVX62etHd2BHPXonY3VY8"
+        }
+      },
+      {
+        "owner": {
+          "ObjectOwner": "0xe198816a57fb251fa82614abfc0037ccf654c99daf7762d7fb2b22de05ae0393"
+        },
+        "reference": {
+          "objectId": "0xbce61de4483221f6cc7ecedb3f581a4cfa0ee0fde97485a87bf14e692cf6e55a",
+          "version": 1120877153,
+          "digest": "6rL1jJkb5t86BaMbQpZJgQZQJGLJtyKMgHNperxBR6KB"
+        }
+      },
+      {
+        "owner": {
+          "ObjectOwner": "0x3bd155b71e17bc21fb1a1c21fc7c914f6165cbf8637d0bdea26316b82ab137b8"
+        },
+        "reference": {
+          "objectId": "0xd49d12f7961704826ebcb2f861c6e40cf8f9bbd5eed8fa12593169a518ba85c7",
+          "version": 1120877153,
+          "digest": "ELF5GZoEUzfQSZP8VbEgfDnvsHjr2vxWo6QNcmVXhNax"
+        }
+      }
+    ],
+    "mutated": [
+      {
+        "owner": {
+          "Shared": {
+            "initial_shared_version": 6
+          }
+        },
+        "reference": {
+          "objectId": "0x2083b353849d4880ab2e0c5943fa8be12f60f4ab9daf1e18ce7c6ec3b685dd63",
+          "version": 1120877153,
+          "digest": "7dfEY5i7WwSMPdBeAsBZjWS7KPqsYn7ZPR86Lqjqg1cv"
+        }
+      }
+    ],
+    "accumulatorEvents": [
+      {
+        "accumulatorObj": "0x3c5dfe90bbc1ba9b2c596f0cfb46b05d73644b30aa58a5b19119ea11e2db1f23",
+        "address": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa",
+        "ty": "0x2::balance::Balance<0x2::sui::SUI>",
+        "operation": "split",
+        "value": {
+          "integer": 11404773
+        }
+      }
+    ],
+    "gasObject": {
+      "owner": {
+        "AddressOwner": "0x0000000000000000000000000000000000000000000000000000000000000000"
+      },
+      "reference": {
+        "objectId": "0x0000000000000000000000000000000000000000000000000000000000000000",
+        "version": 0,
+        "digest": "11111111111111111111111111111111"
+      }
+    },
+    "eventsDigest": "9W3E6jD5uZ4EP1dAs97KhYw7Z3DD2ekfjaQpigCv7cBo"
+  },
+  "events": [
+    {
+      "id": {
+        "txDigest": "7EhP5A2q8fgjeZmZQUnrdVkzLCtjR8LpgGUtAaQXAYfv",
+        "eventSeq": "0"
+      },
+      "packageId": "0x724ad12b028bb5038c5e305c37de9958a7a19ce8159a6654a9edfa33a5c3c767",
+      "transactionModule": "bag_dof",
+      "sender": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa",
+      "type": "0x724ad12b028bb5038c5e305c37de9958a7a19ce8159a6654a9edfa33a5c3c767::bag_dof::CTICreated",
+      "parsedJson": {
+        "cti_id": "0xd49d12f7961704826ebcb2f861c6e40cf8f9bbd5eed8fa12593169a518ba85c7",
+        "producer": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa",
+        "tier": 3.0,
+        "timestamp": "1796751238879"
+      },
+      "bcsEncoding": "base64",
+      "bcs": "1J0S95YXBIJuvLL4YcbkDPj5u9Xu2PoSWTFppRi6hccTub5dGfjqo/+sR8LNjxd/NA+mpY52RtBZU607WVsPqgPfJrhWogEAAA==",
+      "timestampMs": "1796751239007"
+    }
+  ],
+  "objectChanges": [
+    {
+      "type": "mutated",
+      "sender": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa",
+      "owner": {
+        "Shared": {
+          "initial_shared_version": 6
+        }
+      },
+      "objectType": "0x724ad12b028bb5038c5e305c37de9958a7a19ce8159a6654a9edfa33a5c3c767::bag_dof::CTICollection",
+      "objectId": "0x2083b353849d4880ab2e0c5943fa8be12f60f4ab9daf1e18ce7c6ec3b685dd63",
+      "version": "1120877153",
+      "previousVersion": "1120877118",
+      "digest": "7dfEY5i7WwSMPdBeAsBZjWS7KPqsYn7ZPR86Lqjqg1cv"
+    },
+    {
+      "type": "created",
+      "sender": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa",
+      "owner": {
+        "ObjectOwner": "0x05661681ca18270f8dc50d02de48fcfdaa98e8c8c37c1ded8b866dc1db54d89e"
+      },
+      "objectType": "0x2::dynamic_field::Field<0x2::dynamic_object_field::Wrapper<0x2::object::ID>, 0x2::object::ID>",
+      "objectId": "0x3bd155b71e17bc21fb1a1c21fc7c914f6165cbf8637d0bdea26316b82ab137b8",
+      "version": "1120877153",
+      "digest": "GNgiHw2AufjNvTJBVVH3BK1cVX62etHd2BHPXonY3VY8"
+    },
+    {
+      "type": "created",
+      "sender": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa",
+      "owner": {
+        "ObjectOwner": "0xe198816a57fb251fa82614abfc0037ccf654c99daf7762d7fb2b22de05ae0393"
+      },
+      "objectType": "0x2::dynamic_field::Field<0x2::object::ID, address>",
+      "objectId": "0xbce61de4483221f6cc7ecedb3f581a4cfa0ee0fde97485a87bf14e692cf6e55a",
+      "version": "1120877153",
+      "digest": "6rL1jJkb5t86BaMbQpZJgQZQJGLJtyKMgHNperxBR6KB"
+    },
+    {
+      "type": "created",
+      "sender": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa",
+      "owner": {
+        "ObjectOwner": "0x3bd155b71e17bc21fb1a1c21fc7c914f6165cbf8637d0bdea26316b82ab137b8"
+      },
+      "objectType": "0x724ad12b028bb5038c5e305c37de9958a7a19ce8159a6654a9edfa33a5c3c767::bag_dof::CTI",
+      "objectId": "0xd49d12f7961704826ebcb2f861c6e40cf8f9bbd5eed8fa12593169a518ba85c7",
+      "version": "1120877153",
+      "digest": "ELF5GZoEUzfQSZP8VbEgfDnvsHjr2vxWo6QNcmVXhNax"
+    }
+  ],
+  "balanceChanges": [
+    {
+      "owner": {
+        "AddressOwner": "0x13b9be5d19f8eaa3ffac47c2cd8f177f340fa6a58e7646d05953ad3b595b0faa"
+      },
+      "coinType": "0x2::sui::SUI",
+      "amount": "-11404773"
+    }
+  ],
+  "timestampMs": "1796751239007",
+  "checkpoint": "415631377"
+}
