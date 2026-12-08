@@ -1,0 +1,12 @@
+
+{
+    "type": "malware",
+    "spec_version": "2.1",
+    "tier": "2",
+    "id": "malware--31b946bf-7ae6-4caf-b8fb-e59c19c4033b",
+    "created": "2026-01-10T12:00:00.000Z",
+    "modified": "2026-01-10T12:00:00.000Z",
+    "name": "ExampleTrojan",
+    "is_family": false,
+    "malware_types": ["trojan"]
+}

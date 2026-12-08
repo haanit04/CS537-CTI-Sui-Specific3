@@ -3,3 +3,31 @@ traces/*
 .trace
 .coverage*
 Pub.*.toml
+# Move build files
+build/
+
+# Python generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local backups
+backups/
+*.bak
+
+# Sensitive information
+.env
+.env.*
+.sui/
+*.keystore
+*.key
+*recovery*
+*mnemonic*
+*secret*
+
+# Local deployment configuration
+deployment.json
+
+# Editor settings
+.vscode/
