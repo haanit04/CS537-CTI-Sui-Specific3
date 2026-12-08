@@ -1,0 +1,23 @@
+{
+    "Architecture": "direct_df",
+    "TargetRequests": 10,
+    "CompletedRequests": 10,
+    "FailedTransactions": 0,
+    "Status": "completed",
+    "ComputationMIST": 10000000,
+    "StorageMIST": 95805600,
+    "StorageRebateMIST": 88325968,
+    "NetStorageMIST": 7479632,
+    "NetTotalMIST": 17479632,
+    "ComputationSUI": 0.01,
+    "StorageSUI": 0.0958056,
+    "StorageRebateSUI": 0.088325968,
+    "NetStorageSUI": 0.007479632,
+    "NetTotalSUI": 0.017479632,
+    "AverageCostSUI": 0.0017479631999999998,
+    "BudgetSUI": 2,
+    "UnderBudget": true,
+    "BudgetUtilizationPercent": 0.8739815999999999,
+    "FirstTransaction": "https://suiscan.xyz/testnet/tx/wHTAzLeg9XYEt5Q1eJYFZbLvdAN1sjpSVL7py82YFri",
+    "LastTransaction": "https://suiscan.xyz/testnet/tx/HSMauSSt9xRikMeqwxAkPpnfRX7j72Pyg8GeeiRoYJHt"
+}

@@ -1,0 +1,34 @@
+{
+    "architecture": "direct_df",
+    "target_requests": 100,
+    "collection_id": "0x61bc0fa61319a7fdf2b6d005df7a696f543d53c527edc3267c05cab7a5420677",
+    "cti_ids": [
+        "0xc023b653c46e7db807fa518dd3b37e5c723b172e4eff7d67b0330b7bd228b576",
+        "0x31fbaa9318bcb884315c26df6f0e8afcd83e2123a1ec12537357b1b7a31d0e94",
+        "0x3f779c061b682b476b472dd80ef06b1829dd8244fa739ed7dc57c478dc784f26"
+    ],
+    "setup_complete": true,
+    "benchmark_summary": {
+        "Architecture": "direct_df",
+        "TargetRequests": 100,
+        "CompletedRequests": 100,
+        "FailedTransactions": 0,
+        "Status": "completed",
+        "ComputationMIST": 100000000,
+        "StorageMIST": 884913600,
+        "StorageRebateMIST": 871883600,
+        "NetStorageMIST": 13030000,
+        "NetTotalMIST": 113030000,
+        "ComputationSUI": 0.1,
+        "StorageSUI": 0.8849136,
+        "StorageRebateSUI": 0.8718836,
+        "NetStorageSUI": 0.01303,
+        "NetTotalSUI": 0.11303,
+        "AverageCostSUI": 0.0011303,
+        "BudgetSUI": 2,
+        "UnderBudget": true,
+        "BudgetUtilizationPercent": 5.6515,
+        "FirstTransaction": "https://suiscan.xyz/testnet/tx/9jPAZf8gMHuQLcEBxpExmcfMMe2Hn4WsjTLL9Cz9zpd9",
+        "LastTransaction": "https://suiscan.xyz/testnet/tx/7E9kE4zAiRpUxiRHPYMohHzVrfJzMv1HcRyAarNjQTkj"
+    }
+}

@@ -1,0 +1,6 @@
+code: 'Unknown error', message: "transport error", source: tonic::transport::Error(Transport, hyper::Error(Io, Kind(ConnectionReset)))
+
+Caused by:
+    0: transport error
+    1: connection error
+    2: connection reset

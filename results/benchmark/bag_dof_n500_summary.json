@@ -1,0 +1,23 @@
+{
+    "Architecture": "bag_dof",
+    "TargetRequests": 500,
+    "CompletedRequests": 500,
+    "FailedTransactions": 0,
+    "Status": "completed",
+    "ComputationMIST": 500000000,
+    "StorageMIST": 6512158800,
+    "StorageRebateMIST": 6474271305,
+    "NetStorageMIST": 37887495,
+    "NetTotalMIST": 537887495,
+    "ComputationSUI": 0.5,
+    "StorageSUI": 6.5121588,
+    "StorageRebateSUI": 6.474271305,
+    "NetStorageSUI": 0.037887495,
+    "NetTotalSUI": 0.537887495,
+    "AverageCostSUI": 0.00107577499,
+    "BudgetSUI": 2,
+    "UnderBudget": true,
+    "BudgetUtilizationPercent": 26.89437475,
+    "FirstTransaction": "https://suiscan.xyz/testnet/tx/6rU9yJt8147QJiQE2rFjCDABqLT42qu36eEQNrKUS8dN",
+    "LastTransaction": "https://suiscan.xyz/testnet/tx/C9McHAxTicSkL6zaD8Jkyvnr7FsGng7ZuX7EvVLQ7CSt"
+}
